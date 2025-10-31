@@ -1,0 +1,52 @@
+# === OMNeT++ / INET / Veins / Simu5G ===
+
+# Build and output folders
+/out/
+build/
+cmake-build-*/
+Makefile
+*.o
+*.so
+*.dll
+*.exe
+
+# Simulation results
+results/
+simulations/results/
+*.vec
+*.sca
+*.vci
+*.vci
+*.elog
+*.tlog
+
+# Temporary or generated files
+*.tmp
+*.log
+*.bak
+*.old
+*.out
+*.opp
+*.dbg
+
+# Eclipse or IDE files
+.project
+.cproject
+.omnetpp
+.settings/
+.idea/
+.vscode/
+
+# Python cache (if any)
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Archives or large outputs
+*.zip
+*.tar
+*.tar.gz
+*.7z

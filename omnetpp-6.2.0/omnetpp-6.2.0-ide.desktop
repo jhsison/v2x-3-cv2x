@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Exec=/home/opp_env/default_workspace/omnetpp-6.2.0/bin/opp_ide
+Icon=/home/opp_env/default_workspace/omnetpp-6.2.0/images/logo/logo128.png
+Name=OMNeT++ 6.2.0 IDE
+Categories=Development

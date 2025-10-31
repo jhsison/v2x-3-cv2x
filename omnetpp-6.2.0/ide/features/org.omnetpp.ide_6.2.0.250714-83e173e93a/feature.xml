@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feature
+      id="org.omnetpp.ide"
+      label="OMNeT++ IDE"
+      version="6.2.0.250714-83e173e93a"
+      provider-name="OpenSim Ltd."
+      os="linux,macosx,win32"
+      ws="cocoa,gtk,win32"
+      arch="x86_64,aarch64">
+
+   <requires>
+      <import feature="org.eclipse.platform"/>
+      <import feature="org.eclipse.cdt"/>
+      <import feature="org.eclipse.gef"/>
+      <import feature="org.eclipse.gmf.runtime.thirdparty"/>
+      <import feature="org.python.pydev.feature"/>
+   </requires>
+
+   <plugin
+         id="org.omnetpp.common.core"
+         download-size="3328"
+         install-size="4097"
+         version="6.2.0.250714-83e173e93a"
+         unpack="false"/>
+
+   <plugin
+         id="org.omnetpp.common"
+         download-size="1051"
+         install-size="2002"
+         version="6.2.0.250714-83e173e93a"
+         unpack="false"/>
+
+   <plugin
+         id="org.omnetpp.eventlogtable"
+         download-size="114"
+         install-size="257"
+         version="6.2.0.250714-83e173e93a"
+         unpack="false"/>
+
+   <plugin
+         id="org.omnetpp.figures"
+         download-size="74"
+         install-size="143"
+         version="6.2.0.250714-83e173e93a"
+         unpack="false"/>
+
+   <plugin
+         id="org.omnetpp.ide.nativelibs"
+         download-size="255"
+         install-size="601"
+         version="6.2.0.250714-83e173e93a"/>
+
+   <plugin
+         id="org.omnetpp.ide.nativelibs.linux.x86_64"
+         os="linux"
+         arch="x86_64"
+         download-size="2038"
+         install-size="5683"
+         version="6.2.0.250714-83e173e93a"
+         fragment="true"/>
+
+   <plugin
+         id="org.omnetpp.ide.nativelibs.linux.aarch64"
+         os="linux"
+         arch="aarch64"
+         download-size="1958"
+         install-size="5328"
+         version="6.2.0.250714-83e173e93a"
+         fragment="true"/>
+
+   <plugin
+         id="org.omnetpp.ide.nativelibs.macosx"
+         os="macosx"
+         download-size="2976"
+         install-size="7712"
+         version="6.2.0.250714-83e173e93a"
+         fragment="true"/>
+
+   <plugin
+         id="org.omnetpp.ide.nativelibs.win32.x86_64"
+         os="win32"
+         arch="x86_64"
+         download-size="1693"
+         install-size="4230"
+         version="6.2.0.250714-83e173e93a"
+         fragment="true"/>
+
+   <plugin
+         id="org.omnetpp.inifile.editor"
+         download-size="527"
+         install-size="1068"
+         version="6.2.0.250714-83e173e93a"
+         unpack="false"/>
+
+   <plugin
+         id="org.omnetpp.main"
+         download-size="182"
+         install-size="808"
+         version="6.2.0.250714-83e173e93a"
+         unpack="false"/>
+
+   <plugin
+         id="org.omnetpp.ned.core"
+         download-size="127"
+         install-size="278"
+         version="6.2.0.250714-83e173e93a"
+         unpack="false"/>
+
+   <plugin
+         id="org.omnetpp.ned.editor"
+         download-size="652"
+         install-size="1289"
+         version="6.2.0.250714-83e173e93a"
+         unpack="false"/>
+
+   <plugin
+         id="org.omnetpp.ned.model"
+         download-size="199"
+         install-size="435"
+         version="6.2.0.250714-83e173e93a"
+         unpack="false"/>
+
+   <plugin
+         id="org.omnetpp.scave"
+         download-size="1015"
+         install-size="2416"
+         version="6.2.0.250714-83e173e93a"
+         unpack="false"/>
+
+   <plugin
+         id="org.omnetpp.scave.builder"
+         download-size="16"
+         install-size="35"
+         version="6.2.0.250714-83e173e93a"
+         unpack="false"/>
+
+   <plugin
+         id="org.omnetpp.python"
+         download-size="9"
+         install-size="24"
+         version="6.2.0.250714-83e173e93a"
+         unpack="false"/>
+
+   <plugin
+         id="org.omnetpp.scave.pychart"
+         download-size="390"
+         install-size="830"
+         version="6.2.0.250714-83e173e93a"
+         unpack="false"/>
+
+   <plugin
+         id="org.omnetpp.scave.templates"
+         download-size="1966"
+         install-size="2205"
+         version="6.2.0.250714-83e173e93a"
+         unpack="false"/>
+
+   <plugin
+         id="org.omnetpp.scave.model"
+         download-size="70"
+         install-size="197"
+         version="6.2.0.250714-83e173e93a"
+         unpack="false"/>
+
+   <plugin
+         id="org.omnetpp.sequencechart"
+         download-size="374"
+         install-size="762"
+         version="6.2.0.250714-83e173e93a"
+         unpack="false"/>
+
+   <plugin
+         id="org.omnetpp.launch"
+         download-size="100"
+         install-size="209"
+         version="6.2.0.250714-83e173e93a"
+         unpack="false"/>
+
+   <plugin
+         id="org.omnetpp.msg.editor"
+         download-size="38"
+         install-size="70"
+         version="6.2.0.250714-83e173e93a"
+         unpack="false"/>
+
+   <plugin
+         id="org.omnetpp.cdt"
+         download-size="269"
+         install-size="561"
+         version="6.2.0.250714-83e173e93a"
+         unpack="false"/>
+
+   <plugin
+         id="org.omnetpp.dsp"
+         download-size="38"
+         install-size="88"
+         version="6.2.0.250714-83e173e93a"
+         unpack="false"/>
+
+   <plugin
+         id="org.omnetpp.doc"
+         download-size="24382"
+         install-size="54418"
+         version="6.2.0.250714-83e173e93a"/>
+
+   <plugin
+         id="org.omnetpp.neddoc"
+         download-size="254"
+         install-size="675"
+         version="6.2.0.250714-83e173e93a"
+         unpack="false"/>
+
+   <plugin
+         id="org.visigoths.freemarker"
+         download-size="788"
+         install-size="892"
+         version="2.3.15"/>
+
+   <plugin
+         id="org.visigoths.freemarker.ide"
+         download-size="62"
+         install-size="112"
+         version="0.3.1.omnetpp"
+         unpack="false"/>
+
+   <plugin
+         id="org.swtworkbench.xswt"
+         download-size="229"
+         install-size="438"
+         version="1.1.2"
+         unpack="false"/>
+
+</feature>

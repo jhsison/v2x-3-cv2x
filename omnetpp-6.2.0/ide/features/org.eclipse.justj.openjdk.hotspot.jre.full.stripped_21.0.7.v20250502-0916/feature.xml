@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Copyright (c) 2020 Eclipse contributors and others.
+
+This program and the accompanying materials
+are made available under the terms of the Eclipse Public License 2.0
+which accompanies this distribution, and is available at
+https://www.eclipse.org/legal/epl-2.0/
+
+SPDX-License-Identifier: EPL-2.0
+-->
+<feature
+      id="org.eclipse.justj.openjdk.hotspot.jre.full.stripped"
+      label="%featureName"
+      version="21.0.7.v20250502-0916"
+      provider-name="%providerName">
+
+   <description>
+      %description
+   </description>
+
+   <copyright>
+      %copyright
+   </copyright>
+
+   <license url="%licenseURL">
+      %license
+   </license>
+
+   <plugin
+         id="org.eclipse.justj.openjdk.hotspot.jre.full.stripped"
+         download-size="21"
+         install-size="69"
+         version="21.0.7.v20250502-0916"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.justj.openjdk.hotspot.jre.full.stripped.linux.aarch64"
+         os="linux"
+         arch="aarch64"
+         download-size="74954"
+         install-size="126575"
+         version="21.0.7.v20250502-0916"
+         fragment="true"/>
+
+   <plugin
+         id="org.eclipse.justj.openjdk.hotspot.jre.full.stripped.linux.ppc64le"
+         os="linux"
+         arch="ppc64le"
+         download-size="75793"
+         install-size="130865"
+         version="21.0.7.v20250502-0916"
+         fragment="true"/>
+
+   <plugin
+         id="org.eclipse.justj.openjdk.hotspot.jre.full.stripped.linux.riscv64"
+         os="linux"
+         arch="riscv64"
+         download-size="73853"
+         install-size="114669"
+         version="21.0.7.v20250502-0916"
+         fragment="true"/>
+
+   <plugin
+         id="org.eclipse.justj.openjdk.hotspot.jre.full.stripped.linux.x86_64"
+         os="linux"
+         arch="x86_64"
+         download-size="75516"
+         install-size="124639"
+         version="21.0.7.v20250502-0916"
+         fragment="true"/>
+
+   <plugin
+         id="org.eclipse.justj.openjdk.hotspot.jre.full.stripped.macosx.x86_64"
+         os="macosx"
+         arch="x86_64"
+         download-size="73149"
+         install-size="119402"
+         version="21.0.7.v20250502-0916"
+         fragment="true"/>
+
+   <plugin
+         id="org.eclipse.justj.openjdk.hotspot.jre.full.stripped.macosx.aarch64"
+         os="macosx"
+         arch="aarch64"
+         download-size="71984"
+         install-size="118525"
+         version="21.0.7.v20250502-0916"
+         fragment="true"/>
+
+   <plugin
+         id="org.eclipse.justj.openjdk.hotspot.jre.full.stripped.win32.aarch64"
+         os="win32"
+         arch="aarch64"
+         download-size="69883"
+         install-size="108877"
+         version="21.0.7.v20250502-0916"
+         fragment="true"/>
+
+   <plugin
+         id="org.eclipse.justj.openjdk.hotspot.jre.full.stripped.win32.x86_64"
+         os="win32"
+         arch="x86_64"
+         download-size="72364"
+         install-size="112664"
+         version="21.0.7.v20250502-0916"
+         fragment="true"/>
+
+</feature>

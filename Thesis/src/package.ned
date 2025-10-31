@@ -1,0 +1,3 @@
+package thesis;
+
+@license(LGPL);

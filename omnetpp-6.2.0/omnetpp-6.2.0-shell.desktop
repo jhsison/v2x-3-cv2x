@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Exec=/bin/bash --rcfile /home/opp_env/default_workspace/omnetpp-6.2.0/setenv
+Terminal=true
+Icon=/home/opp_env/default_workspace/omnetpp-6.2.0/images/logo/logo128s.png
+Name=OMNeT++ 6.2.0 Shell
+Categories=Development

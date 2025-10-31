@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+
+  <!-- Map SUMO vType keys -> OMNeT++ module type & name -->
+  <moduleTypeMappings>
+    <!-- Must match your NED UE module -->
+    <mapping sumo="car" type="simu5g.nodes.cars.NRCar" name="jeep"/>
+    <mapping sumo="bus_bus" type="simu5g.nodes.cars.NRCar" name="jeep"/>
+    <!--  <mapping sumo="ped_pedestrian" type="thesis.ue" name="ped_node"/> -->
+  </moduleTypeMappings>
+
+</config>

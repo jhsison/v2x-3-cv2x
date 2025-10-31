@@ -1,0 +1,345 @@
+<?xml version="1.0"?>
+<X2Config>
+
+    <!-- ================= LTE eNB <-> eNB ================= -->
+    <X2Connection src="enb[0]" dest="enb[1]"/>
+    <X2Connection src="enb[1]" dest="enb[0]"/>
+    <X2Connection src="enb[0]" dest="enb[2]"/>
+    <X2Connection src="enb[2]" dest="enb[0]"/>
+    <X2Connection src="enb[0]" dest="enb[3]"/>
+    <X2Connection src="enb[3]" dest="enb[0]"/>
+    <X2Connection src="enb[0]" dest="enb[4]"/>
+    <X2Connection src="enb[4]" dest="enb[0]"/>
+    <X2Connection src="enb[0]" dest="enb[5]"/>
+    <X2Connection src="enb[5]" dest="enb[0]"/>
+    <X2Connection src="enb[0]" dest="enb[6]"/>
+    <X2Connection src="enb[6]" dest="enb[0]"/>
+    <X2Connection src="enb[0]" dest="enb[7]"/>
+    <X2Connection src="enb[7]" dest="enb[0]"/>
+    <X2Connection src="enb[0]" dest="enb[8]"/>
+    <X2Connection src="enb[8]" dest="enb[0]"/>
+    <X2Connection src="enb[0]" dest="enb[9]"/>
+    <X2Connection src="enb[9]" dest="enb[0]"/>
+    <X2Connection src="enb[0]" dest="enb[10]"/>
+    <X2Connection src="enb[10]" dest="enb[0]"/>
+    <X2Connection src="enb[0]" dest="enb[11]"/>
+    <X2Connection src="enb[11]" dest="enb[0]"/>
+    <X2Connection src="enb[0]" dest="enb[12]"/>
+    <X2Connection src="enb[12]" dest="enb[0]"/>
+    <X2Connection src="enb[0]" dest="enb[13]"/>
+    <X2Connection src="enb[13]" dest="enb[0]"/>
+    <X2Connection src="enb[0]" dest="enb[14]"/>
+    <X2Connection src="enb[14]" dest="enb[0]"/>
+    <X2Connection src="enb[0]" dest="enb[15]"/>
+    <X2Connection src="enb[15]" dest="enb[0]"/>
+	
+    <X2Connection src="enb[1]" dest="enb[2]"/>
+    <X2Connection src="enb[2]" dest="enb[1]"/>
+    <X2Connection src="enb[1]" dest="enb[3]"/>
+    <X2Connection src="enb[3]" dest="enb[1]"/>
+    <X2Connection src="enb[1]" dest="enb[4]"/>
+    <X2Connection src="enb[4]" dest="enb[1]"/>
+    <X2Connection src="enb[1]" dest="enb[5]"/>
+    <X2Connection src="enb[5]" dest="enb[1]"/>
+    <X2Connection src="enb[1]" dest="enb[6]"/>
+    <X2Connection src="enb[6]" dest="enb[1]"/>
+    <X2Connection src="enb[1]" dest="enb[7]"/>
+    <X2Connection src="enb[7]" dest="enb[1]"/>
+    <X2Connection src="enb[1]" dest="enb[8]"/>
+    <X2Connection src="enb[8]" dest="enb[1]"/>
+    <X2Connection src="enb[1]" dest="enb[9]"/>
+    <X2Connection src="enb[9]" dest="enb[1]"/>
+    <X2Connection src="enb[1]" dest="enb[10]"/>
+    <X2Connection src="enb[10]" dest="enb[1]"/>
+    <X2Connection src="enb[1]" dest="enb[11]"/>
+    <X2Connection src="enb[11]" dest="enb[1]"/>
+    <X2Connection src="enb[1]" dest="enb[12]"/>
+    <X2Connection src="enb[12]" dest="enb[1]"/>
+    <X2Connection src="enb[1]" dest="enb[13]"/>
+    <X2Connection src="enb[13]" dest="enb[1]"/>
+    <X2Connection src="enb[1]" dest="enb[14]"/>
+    <X2Connection src="enb[14]" dest="enb[1]"/>
+    <X2Connection src="enb[1]" dest="enb[15]"/>
+    <X2Connection src="enb[15]" dest="enb[1]"/>
+    
+	<X2Connection src="enb[2]" dest="enb[3]"/>
+    <X2Connection src="enb[3]" dest="enb[2]"/>
+    <X2Connection src="enb[2]" dest="enb[4]"/>
+    <X2Connection src="enb[4]" dest="enb[2]"/>
+    <X2Connection src="enb[2]" dest="enb[5]"/>
+    <X2Connection src="enb[5]" dest="enb[2]"/>
+    <X2Connection src="enb[2]" dest="enb[6]"/>
+    <X2Connection src="enb[6]" dest="enb[2]"/>
+    <X2Connection src="enb[2]" dest="enb[7]"/>
+    <X2Connection src="enb[7]" dest="enb[2]"/>
+    <X2Connection src="enb[2]" dest="enb[8]"/>
+    <X2Connection src="enb[8]" dest="enb[2]"/>
+    <X2Connection src="enb[2]" dest="enb[9]"/>
+    <X2Connection src="enb[9]" dest="enb[2]"/>
+    <X2Connection src="enb[2]" dest="enb[10]"/>
+    <X2Connection src="enb[10]" dest="enb[2]"/>
+    <X2Connection src="enb[2]" dest="enb[11]"/>
+    <X2Connection src="enb[11]" dest="enb[2]"/>
+    <X2Connection src="enb[2]" dest="enb[12]"/>
+    <X2Connection src="enb[12]" dest="enb[2]"/>
+    <X2Connection src="enb[2]" dest="enb[13]"/>
+    <X2Connection src="enb[13]" dest="enb[2]"/>
+    <X2Connection src="enb[2]" dest="enb[14]"/>
+    <X2Connection src="enb[14]" dest="enb[2]"/>
+    <X2Connection src="enb[2]" dest="enb[15]"/>
+    <X2Connection src="enb[15]" dest="enb[2]"/>
+    
+	<X2Connection src="enb[3]" dest="enb[4]"/>
+    <X2Connection src="enb[4]" dest="enb[3]"/>
+    <X2Connection src="enb[3]" dest="enb[5]"/>
+    <X2Connection src="enb[5]" dest="enb[3]"/>
+    <X2Connection src="enb[3]" dest="enb[6]"/>
+    <X2Connection src="enb[6]" dest="enb[3]"/>
+    <X2Connection src="enb[3]" dest="enb[7]"/>
+    <X2Connection src="enb[7]" dest="enb[3]"/>
+    <X2Connection src="enb[3]" dest="enb[8]"/>
+    <X2Connection src="enb[8]" dest="enb[3]"/>
+    <X2Connection src="enb[3]" dest="enb[9]"/>
+    <X2Connection src="enb[9]" dest="enb[3]"/>
+    <X2Connection src="enb[3]" dest="enb[10]"/>
+    <X2Connection src="enb[10]" dest="enb[3]"/>
+    <X2Connection src="enb[3]" dest="enb[11]"/>
+    <X2Connection src="enb[11]" dest="enb[3]"/>
+    <X2Connection src="enb[3]" dest="enb[12]"/>
+    <X2Connection src="enb[12]" dest="enb[3]"/>
+    <X2Connection src="enb[3]" dest="enb[13]"/>
+    <X2Connection src="enb[13]" dest="enb[3]"/>
+    <X2Connection src="enb[3]" dest="enb[14]"/>
+    <X2Connection src="enb[14]" dest="enb[3]"/>
+    <X2Connection src="enb[3]" dest="enb[15]"/>
+    <X2Connection src="enb[15]" dest="enb[3]"/>
+    
+	<X2Connection src="enb[4]" dest="enb[5]"/>
+    <X2Connection src="enb[5]" dest="enb[4]"/>
+    <X2Connection src="enb[4]" dest="enb[6]"/>
+    <X2Connection src="enb[6]" dest="enb[4]"/>
+    <X2Connection src="enb[4]" dest="enb[7]"/>
+    <X2Connection src="enb[7]" dest="enb[4]"/>
+    <X2Connection src="enb[4]" dest="enb[8]"/>
+    <X2Connection src="enb[8]" dest="enb[4]"/>
+    <X2Connection src="enb[4]" dest="enb[9]"/>
+    <X2Connection src="enb[9]" dest="enb[4]"/>
+    <X2Connection src="enb[4]" dest="enb[10]"/>
+    <X2Connection src="enb[10]" dest="enb[4]"/>
+    <X2Connection src="enb[4]" dest="enb[11]"/>
+    <X2Connection src="enb[11]" dest="enb[4]"/>
+    <X2Connection src="enb[4]" dest="enb[12]"/>
+    <X2Connection src="enb[12]" dest="enb[4]"/>
+    <X2Connection src="enb[4]" dest="enb[13]"/>
+    <X2Connection src="enb[13]" dest="enb[4]"/>
+    <X2Connection src="enb[4]" dest="enb[14]"/>
+    <X2Connection src="enb[14]" dest="enb[4]"/>
+    <X2Connection src="enb[4]" dest="enb[15]"/>
+    <X2Connection src="enb[15]" dest="enb[4]"/>
+    
+	<X2Connection src="enb[5]" dest="enb[6]"/>
+    <X2Connection src="enb[6]" dest="enb[5]"/>
+    <X2Connection src="enb[5]" dest="enb[7]"/>
+    <X2Connection src="enb[7]" dest="enb[5]"/>
+    <X2Connection src="enb[5]" dest="enb[8]"/>
+    <X2Connection src="enb[8]" dest="enb[5]"/>
+    <X2Connection src="enb[5]" dest="enb[9]"/>
+    <X2Connection src="enb[9]" dest="enb[5]"/>
+    <X2Connection src="enb[5]" dest="enb[10]"/>
+    <X2Connection src="enb[10]" dest="enb[5]"/>
+    <X2Connection src="enb[5]" dest="enb[11]"/>
+    <X2Connection src="enb[11]" dest="enb[5]"/>
+    <X2Connection src="enb[5]" dest="enb[12]"/>
+    <X2Connection src="enb[12]" dest="enb[5]"/>
+    <X2Connection src="enb[5]" dest="enb[13]"/>
+    <X2Connection src="enb[13]" dest="enb[5]"/>
+    <X2Connection src="enb[5]" dest="enb[14]"/>
+    <X2Connection src="enb[14]" dest="enb[5]"/>
+    <X2Connection src="enb[5]" dest="enb[15]"/>
+    <X2Connection src="enb[15]" dest="enb[5]"/>
+    
+	<X2Connection src="enb[6]" dest="enb[7]"/>
+    <X2Connection src="enb[7]" dest="enb[6]"/>
+    <X2Connection src="enb[6]" dest="enb[8]"/>
+    <X2Connection src="enb[8]" dest="enb[6]"/>
+    <X2Connection src="enb[6]" dest="enb[9]"/>
+    <X2Connection src="enb[9]" dest="enb[6]"/>
+    <X2Connection src="enb[6]" dest="enb[10]"/>
+    <X2Connection src="enb[10]" dest="enb[6]"/>
+    <X2Connection src="enb[6]" dest="enb[11]"/>
+    <X2Connection src="enb[11]" dest="enb[6]"/>
+    <X2Connection src="enb[6]" dest="enb[12]"/>
+    <X2Connection src="enb[12]" dest="enb[6]"/>
+    <X2Connection src="enb[6]" dest="enb[13]"/>
+    <X2Connection src="enb[13]" dest="enb[6]"/>
+    <X2Connection src="enb[6]" dest="enb[14]"/>
+    <X2Connection src="enb[14]" dest="enb[6]"/>
+    <X2Connection src="enb[6]" dest="enb[15]"/>
+    <X2Connection src="enb[15]" dest="enb[6]"/>
+    
+	<X2Connection src="enb[7]" dest="enb[8]"/>
+    <X2Connection src="enb[8]" dest="enb[7]"/>
+    <X2Connection src="enb[7]" dest="enb[9]"/>
+    <X2Connection src="enb[9]" dest="enb[7]"/>
+    <X2Connection src="enb[7]" dest="enb[10]"/>
+    <X2Connection src="enb[10]" dest="enb[7]"/>
+    <X2Connection src="enb[7]" dest="enb[11]"/>
+    <X2Connection src="enb[11]" dest="enb[7]"/>
+    <X2Connection src="enb[7]" dest="enb[12]"/>
+    <X2Connection src="enb[12]" dest="enb[7]"/>
+    <X2Connection src="enb[7]" dest="enb[13]"/>
+    <X2Connection src="enb[13]" dest="enb[7]"/>
+    <X2Connection src="enb[7]" dest="enb[14]"/>
+    <X2Connection src="enb[14]" dest="enb[7]"/>
+    <X2Connection src="enb[7]" dest="enb[15]"/>
+    <X2Connection src="enb[15]" dest="enb[7]"/>
+    
+	<X2Connection src="enb[8]" dest="enb[9]"/>
+    <X2Connection src="enb[9]" dest="enb[8]"/>
+    <X2Connection src="enb[8]" dest="enb[10]"/>
+    <X2Connection src="enb[10]" dest="enb[8]"/>
+    <X2Connection src="enb[8]" dest="enb[11]"/>
+    <X2Connection src="enb[11]" dest="enb[8]"/>
+    <X2Connection src="enb[8]" dest="enb[12]"/>
+    <X2Connection src="enb[12]" dest="enb[8]"/>
+    <X2Connection src="enb[8]" dest="enb[13]"/>
+    <X2Connection src="enb[13]" dest="enb[8]"/>
+    <X2Connection src="enb[8]" dest="enb[14]"/>
+    <X2Connection src="enb[14]" dest="enb[8]"/>
+    <X2Connection src="enb[8]" dest="enb[15]"/>
+    <X2Connection src="enb[15]" dest="enb[8]"/>
+    
+	<X2Connection src="enb[9]" dest="enb[10]"/>
+    <X2Connection src="enb[10]" dest="enb[9]"/>
+    <X2Connection src="enb[9]" dest="enb[11]"/>
+    <X2Connection src="enb[11]" dest="enb[9]"/>
+    <X2Connection src="enb[9]" dest="enb[12]"/>
+    <X2Connection src="enb[12]" dest="enb[9]"/>
+    <X2Connection src="enb[9]" dest="enb[13]"/>
+    <X2Connection src="enb[13]" dest="enb[9]"/>
+    <X2Connection src="enb[9]" dest="enb[14]"/>
+    <X2Connection src="enb[14]" dest="enb[9]"/>
+    <X2Connection src="enb[9]" dest="enb[15]"/>
+    <X2Connection src="enb[15]" dest="enb[9]"/>
+    
+	<X2Connection src="enb[10]" dest="enb[11]"/>
+    <X2Connection src="enb[11]" dest="enb[10]"/>
+    <X2Connection src="enb[10]" dest="enb[12]"/>
+    <X2Connection src="enb[12]" dest="enb[10]"/>
+    <X2Connection src="enb[10]" dest="enb[13]"/>
+    <X2Connection src="enb[13]" dest="enb[10]"/>
+    <X2Connection src="enb[10]" dest="enb[14]"/>
+    <X2Connection src="enb[14]" dest="enb[10]"/>
+    <X2Connection src="enb[10]" dest="enb[15]"/>
+    <X2Connection src="enb[15]" dest="enb[10]"/>
+    
+	<X2Connection src="enb[11]" dest="enb[12]"/>
+    <X2Connection src="enb[12]" dest="enb[11]"/>
+    <X2Connection src="enb[11]" dest="enb[13]"/>
+    <X2Connection src="enb[13]" dest="enb[11]"/>
+    <X2Connection src="enb[11]" dest="enb[14]"/>
+    <X2Connection src="enb[14]" dest="enb[11]"/>
+    <X2Connection src="enb[11]" dest="enb[15]"/>
+    <X2Connection src="enb[15]" dest="enb[11]"/>
+    
+	<X2Connection src="enb[12]" dest="enb[13]"/>
+    <X2Connection src="enb[13]" dest="enb[12]"/>
+    <X2Connection src="enb[12]" dest="enb[14]"/>
+    <X2Connection src="enb[14]" dest="enb[12]"/>
+    <X2Connection src="enb[12]" dest="enb[15]"/>
+    <X2Connection src="enb[15]" dest="enb[12]"/>
+    
+	<X2Connection src="enb[13]" dest="enb[14]"/>
+    <X2Connection src="enb[14]" dest="enb[13]"/>
+    <X2Connection src="enb[13]" dest="enb[15]"/>
+    <X2Connection src="enb[15]" dest="enb[13]"/>
+    
+	<X2Connection src="enb[14]" dest="enb[15]"/>
+    <X2Connection src="enb[15]" dest="enb[14]"/>
+
+    <!-- ================= 5G gNB <-> gNB ================= -->
+    <X2Connection src="gnb[0]" dest="gnb[1]"/>
+    <X2Connection src="gnb[1]" dest="gnb[0]"/>
+
+    <!-- ================= LTE eNB <-> 5G gNB ================= -->
+    <X2Connection src="enb[0]" dest="gnb[0]"/>
+    <X2Connection src="gnb[0]" dest="enb[0]"/>
+    <X2Connection src="enb[0]" dest="gnb[1]"/>
+    <X2Connection src="gnb[1]" dest="enb[0]"/>
+    
+	<X2Connection src="enb[1]" dest="gnb[0]"/>
+    <X2Connection src="gnb[0]" dest="enb[1]"/>
+    <X2Connection src="enb[1]" dest="gnb[1]"/>
+    <X2Connection src="gnb[1]" dest="enb[1]"/>
+    
+	<X2Connection src="enb[2]" dest="gnb[0]"/>
+    <X2Connection src="gnb[0]" dest="enb[2]"/>
+    <X2Connection src="enb[2]" dest="gnb[1]"/>
+    <X2Connection src="gnb[1]" dest="enb[2]"/>
+    
+	<X2Connection src="enb[3]" dest="gnb[0]"/>
+    <X2Connection src="gnb[0]" dest="enb[3]"/>
+    <X2Connection src="enb[3]" dest="gnb[1]"/>
+    <X2Connection src="gnb[1]" dest="enb[3]"/>
+    
+	<X2Connection src="enb[4]" dest="gnb[0]"/>
+    <X2Connection src="gnb[0]" dest="enb[4]"/>
+    <X2Connection src="enb[4]" dest="gnb[1]"/>
+    <X2Connection src="gnb[1]" dest="enb[4]"/>
+    
+	<X2Connection src="enb[5]" dest="gnb[0]"/>
+    <X2Connection src="gnb[0]" dest="enb[5]"/>
+    <X2Connection src="enb[5]" dest="gnb[1]"/>
+    <X2Connection src="gnb[1]" dest="enb[5]"/>
+    
+	<X2Connection src="enb[6]" dest="gnb[0]"/>
+    <X2Connection src="gnb[0]" dest="enb[6]"/>
+    <X2Connection src="enb[6]" dest="gnb[1]"/>
+    <X2Connection src="gnb[1]" dest="enb[6]"/>
+    
+	<X2Connection src="enb[7]" dest="gnb[0]"/>
+    <X2Connection src="gnb[0]" dest="enb[7]"/>
+    <X2Connection src="enb[7]" dest="gnb[1]"/>
+    <X2Connection src="gnb[1]" dest="enb[7]"/>
+    
+	<X2Connection src="enb[8]" dest="gnb[0]"/>
+    <X2Connection src="gnb[0]" dest="enb[8]"/>
+    <X2Connection src="enb[8]" dest="gnb[1]"/>
+    <X2Connection src="gnb[1]" dest="enb[8]"/>
+    
+	<X2Connection src="enb[9]" dest="gnb[0]"/>
+    <X2Connection src="gnb[0]" dest="enb[9]"/>
+    <X2Connection src="enb[9]" dest="gnb[1]"/>
+    <X2Connection src="gnb[1]" dest="enb[9]"/>
+    
+	<X2Connection src="enb[10]" dest="gnb[0]"/>
+    <X2Connection src="gnb[0]" dest="enb[10]"/>
+    <X2Connection src="enb[10]" dest="gnb[1]"/>
+    <X2Connection src="gnb[1]" dest="enb[10]"/>
+    
+	<X2Connection src="enb[11]" dest="gnb[0]"/>
+    <X2Connection src="gnb[0]" dest="enb[11]"/>
+    <X2Connection src="enb[11]" dest="gnb[1]"/>
+    <X2Connection src="gnb[1]" dest="enb[11]"/>
+    
+	<X2Connection src="enb[12]" dest="gnb[0]"/>
+    <X2Connection src="gnb[0]" dest="enb[12]"/>
+    <X2Connection src="enb[12]" dest="gnb[1]"/>
+    <X2Connection src="gnb[1]" dest="enb[12]"/>
+    
+	<X2Connection src="enb[13]" dest="gnb[0]"/>
+    <X2Connection src="gnb[0]" dest="enb[13]"/>
+    <X2Connection src="enb[13]" dest="gnb[1]"/>
+    <X2Connection src="gnb[1]" dest="enb[13]"/>
+    
+	<X2Connection src="enb[14]" dest="gnb[0]"/>
+    <X2Connection src="gnb[0]" dest="enb[14]"/>
+    <X2Connection src="enb[14]" dest="gnb[1]"/>
+    <X2Connection src="gnb[1]" dest="enb[14]"/>
+    
+	<X2Connection src="enb[15]" dest="gnb[0]"/>
+    <X2Connection src="gnb[0]" dest="enb[15]"/>
+    <X2Connection src="enb[15]" dest="gnb[1]"/>
+    <X2Connection src="gnb[1]" dest="enb[15]"/>
+
+</X2Config>

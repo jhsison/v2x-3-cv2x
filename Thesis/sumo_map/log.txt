@@ -1,0 +1,132 @@
+Loading net-file from 'draft.net.xml' ... done (1052ms).
+Loading additional-files from 'draft.add.xml' ... done (353ms).
+Loading route-files incrementally from 'routes_fixed.rou.xml'
+Loading done.
+Simulation started with time: 0.00.
+Warning: Person 'ped73' could not find sidewalk on edge '1303596581#2', time=0.00.
+Warning: Person 'ped74' could not find sidewalk on edge '-4308743#2', time=0.00.
+Warning: Person 'ped81' could not find sidewalk on edge '1303596581#1', time=0.00.
+Warning: Person 'ped74' could not find sidewalk on edge '-4308743#2', time=0.20.
+Warning: Destination edge '-4308743#2' does not allow pedestrians.
+Warning: Person 'ped74' could not find sidewalk on edge '-4308743#2', time=0.20.
+Warning: Person 'ped70' could not find sidewalk on edge '-4308743#3', time=5.30.
+Warning: Person 'ped70' could not find sidewalk on edge '-4308743#3', time=5.50.
+Warning: Destination edge '-4308743#3' does not allow pedestrians.
+Warning: Person 'ped70' could not find route across junction 'cluster_11436618022_12074853370' from walkingArea ':cluster_11436618022_12074853370_w0' to edge '-4308743#3', time=5.50.
+Warning: Person 'ped70' could not find sidewalk on edge '-4308743#4', time=5.50.
+Warning: Person 'ped74' could not find route across junction 'cluster_11436618013_12072591082_12072591086_30763116_#1more' from edge '-4308743#2' to edge '5095109#1', time=6.10.
+Warning: Person 'ped6' could not find sidewalk on edge '-29251424', time=39.20.
+Warning: Person 'ped146' could not find sidewalk on edge '-29251424', time=46.20.
+Warning: Person 'ped85' could not find sidewalk on edge '846602455#1', time=52.20.
+Warning: Person 'ped70' could not find sidewalk on edge '-4308743#4', time=52.80.
+Warning: Person 'ped70' could not find route across junction 'cluster_12074853373_26082653' from edge '-4308743#4' to edge '-1303599897#0', time=60.20.
+Warning: Person 'ped85' could not find sidewalk on edge '846602455#1', time=72.70.
+Warning: Destination edge '846602455#1' does not allow pedestrians.
+Warning: Person 'ped85' could not find route across junction '29024778' from walkingArea ':29024778_w0' to edge '846602455#1', time=72.70.
+Warning: Person 'ped85' could not find route across junction '5446799146' from edge '846602455#1' to edge '566236523#1', time=72.70.
+Warning: Person 'ped6' could not find sidewalk on edge '-29251424', time=107.50.
+Warning: Destination edge '-29251424' does not allow pedestrians.
+Warning: Person 'ped6' could not find route across junction 'cluster_12113089193_26082644' from walkingArea ':cluster_12113089193_26082644_w1' to edge '-29251424', time=107.50.
+Warning: Person 'ped6' could not find route across junction 'cluster_12072574819_26082684' from edge '-29251424' to edge '567881809#1', time=107.50.
+Warning: Person 'ped146' could not find sidewalk on edge '-29251424', time=114.10.
+Warning: Destination edge '-29251424' does not allow pedestrians.
+Warning: Person 'ped146' could not find route across junction 'cluster_12113089193_26082644' from walkingArea ':cluster_12113089193_26082644_w1' to edge '-29251424', time=114.10.
+Warning: Person 'ped146' could not find route across junction 'cluster_12072574819_26082684' from edge '-29251424' to edge '567881809#1', time=114.10.
+Warning: Person 'ped141' could not find sidewalk on edge '846602455#1', time=124.20.
+Warning: Person 'ped141' could not find route across junction '29024778' from edge '846602455#1' to edge '617654361#0', time=125.90.
+Warning: Person 'ped146' could not find sidewalk on edge '1303596581#0', time=134.00.
+Warning: Person 'ped146' could not find sidewalk on edge '1303596581#0', time=211.00.
+Warning: Destination edge '1303596581#0' does not allow pedestrians.
+Warning: Person 'ped146' could not find route across junction 'cluster_12072574816_12072574830_30763115' from walkingArea ':cluster_12072574816_12072574830_30763115_w3' to edge '1303596581#0', time=211.00.
+Warning: Person 'ped146' could not find sidewalk on edge '1303596581#1', time=211.00.
+Warning: Person 'ped146' could not find sidewalk on edge '1303596581#1', time=236.30.
+Warning: Person 'ped146' could not find sidewalk on edge '1303596581#2', time=244.40.
+Warning: Person 'ped7' could not find sidewalk on edge '846602455#1', time=250.90.
+Warning: Person 'ped7' could not find route across junction '29024778' from edge '846602455#1' to edge '617654361#0', time=252.80.
+Warning: Person 'ped146' could not find sidewalk on edge '1303596581#2', time=260.20.
+Warning: Person 'ped146' could not find sidewalk on edge '-4308743#2', time=268.90.
+Warning: Person 'ped146' could not find route across junction 'cluster_11436618013_12072591082_12072591086_30763116_#1more' from edge '1303596581#2' to edge '-4308743#2', time=268.90.
+Warning: Person 'ped146' could not find sidewalk on edge '-4308743#3', time=287.20.
+Warning: Person 'ped146' could not find sidewalk on edge '-4308743#3', time=308.70.
+Warning: Person 'ped146' could not find sidewalk on edge '-4308743#4', time=316.30.
+Warning: Person 'ped59' could not find sidewalk on edge '846602455#1', time=351.50.
+Warning: Person 'ped50' could not find sidewalk on edge '846602455#1', time=356.40.
+Warning: Person 'ped50' could not find route across junction '29024778' from edge '846602455#1' to edge '617654361#0', time=358.20.
+Warning: Person 'ped146' could not find sidewalk on edge '-4308743#4', time=363.50.
+Warning: Person 'ped28' could not find sidewalk on edge '846602455#1', time=367.90.
+Warning: Person 'ped146' could not find route across junction 'cluster_12074853373_26082653' from edge '-4308743#4' to edge '-1303599897#0', time=371.00.
+Warning: Person 'ped59' could not find sidewalk on edge '846602455#1', time=371.90.
+Warning: Destination edge '846602455#1' does not allow pedestrians.
+Warning: Person 'ped59' could not find route across junction '29024778' from walkingArea ':29024778_w0' to edge '846602455#1', time=371.90.
+Warning: Person 'ped59' could not find route across junction '5446799146' from edge '846602455#1' to edge '566236523#1', time=371.90.
+Warning: Person 'ped28' could not find sidewalk on edge '846602455#1', time=388.30.
+Warning: Destination edge '846602455#1' does not allow pedestrians.
+Warning: Person 'ped28' could not find route across junction '29024778' from walkingArea ':29024778_w0' to edge '846602455#1', time=388.30.
+Warning: Person 'ped28' could not find route across junction '5446799146' from edge '846602455#1' to edge '566236523#1', time=388.30.
+Warning: Person 'ped70' is jammed on edge '-4308743#4', time=433.90.
+Warning: Person 'ped112' could not find sidewalk on edge '846602455#1', time=579.10.
+Warning: Person 'ped112' could not find sidewalk on edge '846602455#1', time=599.50.
+Warning: Destination edge '846602455#1' does not allow pedestrians.
+Warning: Person 'ped112' could not find route across junction '29024778' from walkingArea ':29024778_w0' to edge '846602455#1', time=599.50.
+Warning: Person 'ped112' could not find route across junction '5446799146' from edge '846602455#1' to edge '566236523#1', time=599.50.
+Warning: Person 'ped91' could not find sidewalk on edge '846602455#1', time=647.30.
+Warning: Person 'ped91' could not find route across junction '29024778' from edge '846602455#1' to edge '617654361#0', time=649.10.
+Warning: Person 'ped1' could not find sidewalk on edge '846602455#1', time=668.50.
+Warning: Person 'ped1' could not find route across junction '29024778' from edge '846602455#1' to edge '617654361#0', time=670.30.
+Warning: Person 'ped41' could not find sidewalk on edge '846602455#1', time=677.60.
+Warning: Person 'ped41' could not find route across junction '29024778' from edge '846602455#1' to edge '617654361#0', time=679.40.
+Warning: Person 'ped146' is jammed on edge '-4308743#4', time=744.80.
+Warning: Person 'ped119' could not find sidewalk on edge '-4308743#4', time=798.70.
+Warning: Person 'ped119' could not find sidewalk on edge '-4308743#4', time=798.90.
+Warning: Destination edge '-4308743#4' does not allow pedestrians.
+Warning: Person 'ped119' could not find route across junction 'cluster_12074853373_26082653' from walkingArea ':cluster_12074853373_26082653_w1' to edge '-4308743#4', time=798.90.
+Warning: Person 'ped119' could not find sidewalk on edge '-4308743#3', time=798.90.
+Warning: Person 'ped54' could not find sidewalk on edge '846602455#1', time=838.20.
+Warning: Person 'ped54' could not find route across junction '29024778' from edge '846602455#1' to edge '617654361#0', time=840.00.
+Warning: Person 'ped119' could not find sidewalk on edge '-4308743#3', time=872.50.
+Warning: Person 'ped119' could not find sidewalk on edge '-4308743#2', time=880.00.
+Warning: Person 'ped119' could not find sidewalk on edge '-4308743#2', time=927.30.
+Warning: Person 'ped119' could not find sidewalk on edge '1303596581#2', time=934.80.
+Warning: Person 'ped119' could not find route across junction 'cluster_11436618013_12072591082_12072591086_30763116_#1more' from edge '-4308743#2' to edge '1303596581#2', time=934.80.
+Warning: Person 'ped119' could not find sidewalk on edge '1303596581#1', time=956.40.
+Warning: Person 'ped119' could not find sidewalk on edge '1303596581#1', time=974.60.
+Warning: Person 'ped119' could not find sidewalk on edge '1303596581#0', time=983.30.
+Warning: Person 'ped119' could not find sidewalk on edge '1303596581#0', time=999.20.
+Warning: Person 'ped119' could not find route across junction 'cluster_12072574816_12072574830_30763115' from edge '1303596581#0' to edge '567881809#1', time=1007.30.
+Warning: Person 'ped82' could not find sidewalk on edge '846602455#1', time=1022.30.
+Warning: Person 'ped82' could not find route across junction '29024778' from edge '846602455#1' to edge '617654361#0', time=1024.00.
+Warning: Person 'ped31' could not find sidewalk on edge '846602455#1', time=1277.00.
+Warning: Person 'ped31' could not find route across junction '29024778' from edge '846602455#1' to edge '617654361#0', time=1278.80.
+Simulation ended at time: 7270.60.
+Reason: All vehicles have left the simulation.
+Performance:
+ Duration: 169.97s
+ Real time factor: 42.7755
+ UPS: 427.749440
+ UPS-Persons: 30670.943867
+Vehicles:
+ Inserted: 1
+ Running: 0
+ Waiting: 0
+Persons:
+ Inserted: 144
+ Running: 0
+ Jammed: 2
+Statistics (avg of 1):
+ RouteLength: 25060.24
+ Speed: 3.45
+ Duration: 7270.50
+ WaitingTime: 43.40
+ TimeLoss: 584.94
+ DepartDelay: 0.00
+Pedestrian Statistics (avg of 144 walks):
+ RouteLength: 1043.63
+ Duration: 839.46
+ TimeLoss: 88.65
+Ride Statistics (avg of 144 rides):
+ WaitingTime: 2077.34
+ RouteLength: 2455.71
+ Duration: 703.46
+ Aborted: 2
+DijkstraRouter answered 6311 queries and explored 10.26 edges on average.
+DijkstraRouter spent 0.06s answering queries (0.01ms on average).

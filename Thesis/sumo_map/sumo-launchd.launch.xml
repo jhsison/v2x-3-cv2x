@@ -1,0 +1,26 @@
+<launch>
+    <!-- SUMO config file -->
+    <copy file="osm.sumocfg" type="config"/>
+    
+    <net-file value="draft.net.xml"/>
+
+    <!-- Supporting files -->
+    <copy file="draft.net.xml"/>
+    <copy file="routes_fixed.rou.xml"/>
+    <copy file="draft.add.xml"/>
+    <copy file="osm.view.xml"/>
+    <copy file="moduleMapping.xml"/>
+
+    <!-- Launch SUMO -->
+	<app>
+	    <executable value="sumo-gui"/>
+	    <options value="--remote-port %PORT% --configuration-file osm.sumocfg --start"/>
+	</app>
+
+
+    <!-- Directory containing osm.sumocfg -->
+    <basedir path="/home/opp_env/default_workspace/Thesis/sumo_map/"/>
+
+    <!-- Seed for reproducibility -->
+    <seed value="0"/>
+</launch>
